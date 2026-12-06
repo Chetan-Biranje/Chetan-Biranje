@@ -6,7 +6,7 @@
 
 ## `01` · Connect with me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-080F1D?style=for-the-badge&logoColor=39D9FF)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
+[![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.tech/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-080F1D?style=for-the-badge&logoColor=39D9FF)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
 
 ## `02` · About Me
 
@@ -16,6 +16,12 @@
 - Application security, access control and vulnerability research.
 - DevSecOps, secure coding and digital forensics learning.
 - Arch Linux research workstation.
+
+## Featured projects
+
+- [SHADEX-Research-Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio) · Research index organized by security topic
+- [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) · Remediation notes and a synthetic Python lab
+- [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) · Application security review guidance and a synthetic lab
 
 ## `03` · Skills & Tools
 
