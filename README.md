@@ -190,3 +190,7 @@ These are planned research directions, not claims of completed work.
 </details>
 
 <p align="center"><img src="assets/demo-metal-footer.svg" width="960" alt="ShadeX metallic blue footer"></p>
+
+## AI assistance
+
+AI tools may assist with work in this repository. Contributors should review and verify AI-assisted changes before submitting them.
