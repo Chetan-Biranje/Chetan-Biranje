@@ -113,6 +113,19 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 ## Research Repositories
 
+### ShadeX · Reporting and secure coding
+
+[Medium articles](https://chetanbiranje.medium.com/) · [LinkedIn](https://www.linkedin.com/in/chetanbiranje/)
+
+- [ShadeX-Security-Labs](https://github.com/Chetan-Biranje/ShadeX-Security-Labs) — Practice separating evidence from assumptions in a fictional case.
+- [ShadeX-Cybersecurity-Roadmap](https://github.com/Chetan-Biranje/ShadeX-Cybersecurity-Roadmap) — Follow a four-week plan with review questions.
+- [ShadeX-Secure-Coding](https://github.com/Chetan-Biranje/ShadeX-Secure-Coding) — Run Python tests for privacy-aware event logging.
+- [ShadeX-Bug-Bounty-Tracker](https://github.com/Chetan-Biranje/ShadeX-Bug-Bounty-Tracker) — Explore an offline dashboard with fictional data.
+- [ShadeX-Bug-Report-Templates](https://github.com/Chetan-Biranje/ShadeX-Bug-Report-Templates) — Review scope, evidence and limitations before submission.
+- [ShadeX-Security-Research](https://github.com/Chetan-Biranje/ShadeX-Security-Research) — Read the lessons from my first 31 submissions.
+
+### Further research
+
 [Open the SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio)
 
 <details>
