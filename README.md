@@ -20,8 +20,8 @@
 ## Featured projects
 
 - [SHADEX-Research-Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio) · Research index organized by security topic
-- [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) · Remediation notes and a synthetic Python lab
-- [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) · Application security review guidance and a synthetic lab
+- [Secure-Coding-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Secure-Coding-Research) · Remediation notes and a synthetic Python lab
+- [Application-Security-Playbooks](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Application-Security-Playbooks) · Application security review guidance and a synthetic lab
 
 ## `03` · Skills & Tools
 
@@ -117,12 +117,12 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 [Medium articles](https://chetanbiranje.medium.com/) · [LinkedIn](https://www.linkedin.com/in/chetanbiranje/)
 
-- [ShadeX-Security-Labs](https://github.com/Chetan-Biranje/ShadeX-Security-Labs) — Practice separating evidence from assumptions in a fictional case.
-- [ShadeX-Cybersecurity-Roadmap](https://github.com/Chetan-Biranje/ShadeX-Cybersecurity-Roadmap) — Follow a four-week plan with review questions.
-- [ShadeX-Secure-Coding](https://github.com/Chetan-Biranje/ShadeX-Secure-Coding) — Run Python tests for privacy-aware event logging.
-- [ShadeX-Bug-Bounty-Tracker](https://github.com/Chetan-Biranje/ShadeX-Bug-Bounty-Tracker) — Explore an offline dashboard with fictional data.
-- [ShadeX-Bug-Report-Templates](https://github.com/Chetan-Biranje/ShadeX-Bug-Report-Templates) — Review scope, evidence and limitations before submission.
-- [ShadeX-Security-Research](https://github.com/Chetan-Biranje/ShadeX-Security-Research) — Read the lessons from my first 31 submissions.
+- [ShadeX-Security-Labs](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/ShadeX-Security-Labs) — Practice separating evidence from assumptions in a fictional case.
+- [ShadeX-Cybersecurity-Roadmap](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/ShadeX-Cybersecurity-Roadmap) — Follow a four-week plan with review questions.
+- [ShadeX-Secure-Coding](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/ShadeX-Secure-Coding) — Run Python tests for privacy-aware event logging.
+- [ShadeX-Bug-Bounty-Tracker](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/ShadeX-Bug-Bounty-Tracker) — Explore an offline dashboard with fictional data.
+- [ShadeX-Bug-Report-Templates](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/ShadeX-Bug-Report-Templates) — Review scope, evidence and limitations before submission.
+- [ShadeX-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/ShadeX-Security-Research) — Read the lessons from my first 31 submissions.
 
 ### Further research
 
@@ -133,22 +133,22 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 | Repository | Topic |
 |---|---|
-| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Responsible vulnerability research and reporting |
-| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | OAuth and OIDC testing notes |
-| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | API authorization, BOLA and BFLA |
-| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Business logic flaws |
-| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Web application security |
-| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | AppSec checklists and playbooks |
-| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Secure coding notes |
-| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Threat modeling |
-| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | DevSecOps and supply chain |
-| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | OWASP-based labs |
-| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Reconnaissance methods |
-| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Linux and container hardening |
-| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Digital forensics |
-| [CVE-Analysis-Notes](https://github.com/Chetan-Biranje/CVE-Analysis-Notes) | Defensive write-ups of public CVEs |
-| [Bug-Bounty-Report-Templates](https://github.com/Chetan-Biranje/Bug-Bounty-Report-Templates) | Report template and evidence checklists |
-| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Small Python security tools |
+| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Bug-Bounty-Research-Notes) | Responsible vulnerability research and reporting |
+| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/OAuth-OIDC-Security-Research) | OAuth and OIDC testing notes |
+| [API-Authorization-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/API-Authorization-Research) | API authorization, BOLA and BFLA |
+| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Business-Logic-Security-Research) | Business logic flaws |
+| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Web-Application-Security-Research) | Web application security |
+| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Application-Security-Playbooks) | AppSec checklists and playbooks |
+| [Secure-Coding-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Secure-Coding-Research) | Secure coding notes |
+| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Threat-Modeling-Research) | Threat modeling |
+| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/DevSecOps-Security-Research) | DevSecOps and supply chain |
+| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/OWASP-Security-Labs) | OWASP-based labs |
+| [Security-Recon-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Security-Recon-Research) | Reconnaissance methods |
+| [Linux-Security-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Linux-Security-Research) | Linux and container hardening |
+| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Digital-Forensics-Research) | Digital forensics |
+| [CVE-Analysis-Notes](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/CVE-Analysis-Notes) | Defensive write-ups of public CVEs |
+| [Bug-Bounty-Report-Templates](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Bug-Bounty-Report-Templates) | Report template and evidence checklists |
+| [Python-Security-Utilities](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Python-Security-Utilities) | Small Python security tools |
 
 </details>
 
