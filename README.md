@@ -19,6 +19,7 @@
 
 ## Featured projects
 
+- **AI privacy pilot · 14/16 follow-up cases passed before revision** (synthetic identifier masking tests).
 - [SHADEX-Research-Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio) · Research index organized by security topic
 - [Secure-Coding-Research](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Secure-Coding-Research) · Remediation notes and a synthetic Python lab
 - [Application-Security-Playbooks](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio/tree/main/research/Application-Security-Playbooks) · Application security review guidance and a synthetic lab
