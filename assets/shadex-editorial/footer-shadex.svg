@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="Chetan Biranje ShadeX footer">
+  <defs>
+    <linearGradient id="f-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E344A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#39D9FF"/>
+      <stop offset="1" stop-color="#1E344A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+  .sx-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+  .sx-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .sx-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  .sx-in { animation: sx-in 0.9s cubic-bezier(.16,1,.3,1) both; }
+  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.4s cubic-bezier(.65,0,.35,1) .25s forwards; }
+  @keyframes sx-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes sx-draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .sx-in { animation: none; } .sx-draw { animation: none; stroke-dashoffset: 0; } }
+</style>
+  <rect x="36" y="10" width="1128" height="104" rx="16" fill="#0D1522" stroke="#1E344A" stroke-width="1"/>
+  <line x1="200" y1="10" x2="1000" y2="10" stroke="url(#f-line)" stroke-width="1.5"/>
+  <g class="sx-in">
+    <text class="sx-serif" x="600" y="54" font-size="24" text-anchor="middle" fill="#E6F1FA">ShadeX  ·  Chetan Biranje</text>
+    <text class="sx-mono" x="600" y="84" font-size="11.5" letter-spacing="2" text-anchor="middle" fill="#8FA6BE">ACCURACY OVER AGREEMENT  ·  EVIDENCE OVER SPECULATION  ·  QUALITY OVER PRAISE</text>
+  </g>
+</svg>
