@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 192" width="1200" height="192" role="img" aria-label="ShadeGuard: Open-source defensive application security tooling by ShadeX for structured">
+  <style>
+  .sx-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+  .sx-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .sx-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  .sx-in { animation: sx-in 0.9s cubic-bezier(.16,1,.3,1) both; }
+  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.4s cubic-bezier(.65,0,.35,1) .25s forwards; }
+  @keyframes sx-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes sx-draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .sx-in { animation: none; } .sx-draw { animation: none; stroke-dashoffset: 0; } }
+</style>
+  <rect x="36" y="8" width="1128" height="174" rx="16" fill="#0D1522" stroke="#1E344A" stroke-width="1"/>
+  <rect x="36" y="8" width="4" height="174" rx="2" fill="#39D9FF"/>
+  <g class="sx-in">
+    <text class="sx-mono" x="72" y="42" font-size="11" letter-spacing="2.2" fill="#39D9FF">PROJECT 03  ·  DEFENSIVE APPSEC</text>
+    <rect x="964" y="24" width="166" height="24" rx="12" fill="#070B12" stroke="#39D9FF" stroke-opacity="0.55" stroke-width="1"/>
+    <text class="sx-mono" x="1047" y="40" font-size="10.5" letter-spacing="1.2" text-anchor="middle" fill="#39D9FF">PUBLIC REPO</text>
+
+    <text class="sx-serif" x="72" y="82" font-size="30" fill="#E6F1FA" font-weight="400">ShadeGuard</text>
+    <text class="sx-sans" x="72" y="112" font-size="14.5" fill="#8FA6BE">Open-source defensive application security tooling by ShadeX for structured</text>
+    <text class="sx-sans" x="72" y="133" font-size="14.5" fill="#8FA6BE">AppSec workflows, security review automation, and reproducible checks.</text>
+    <rect x="72" y="136" width="74" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="109.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">Python</text><rect x="156" y="136" width="74" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="193.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">AppSec</text><rect x="240" y="136" width="98" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="289.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">DevSecOps</text><rect x="348" y="136" width="106" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="401.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">Automation</text>
+  </g>
+</svg>
