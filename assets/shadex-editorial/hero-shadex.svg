@@ -1,59 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Chetan Biranje (ShadeX) — Cybersecurity and AI Security Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Chetan Biranje (ShadeX) — Cybersecurity and AI Security Researcher">
   <defs>
-    <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#05080E"/>
-      <stop offset="0.55" stop-color="#070B12"/>
-      <stop offset="1" stop-color="#0A1624"/>
+    
+    <linearGradient id="bg-hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09111D"/>
+      <stop offset="0.55" stop-color="#0C1524"/>
+      <stop offset="1" stop-color="#091522"/>
     </linearGradient>
-    <radialGradient id="h-glow" cx="0.82" cy="0.45" r="0.55">
+    <radialGradient id="gl-hero" cx="0.88" cy="0.48" r="0.48">
       <stop offset="0" stop-color="#39D9FF" stop-opacity="0.18"/>
-      <stop offset="0.45" stop-color="#14B8A6" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#070B12" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#14B8A6" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0C1524" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="h-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#39D9FF"/>
-      <stop offset="0.5" stop-color="#14B8A6"/>
-      <stop offset="1" stop-color="#1E344A" stop-opacity="0.2"/>
+    <linearGradient id="bd-hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0.85"/>
+      <stop offset="0.35" stop-color="#2B5176"/>
+      <stop offset="1" stop-color="#1B3149"/>
     </linearGradient>
-    <pattern id="h-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E344A" stroke-width="0.6" stroke-opacity="0.35"/>
+    <linearGradient id="sh-hero" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#EDF6FD" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.42;1" dur="8s" begin="1.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="gr-hero" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1B3149" stroke-width="0.45" stroke-opacity="0.35"/>
     </pattern>
+    <radialGradient id="h-orb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#14B8A6" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#060A11" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h-name" gradientUnits="userSpaceOnUse" x1="64" y1="0" x2="620" y2="0">
+      <stop offset="0" stop-color="#EDF6FD"/>
+      <stop offset="0.65" stop-color="#EDF6FD"/>
+      <stop offset="1" stop-color="#39D9FF"/>
+    </linearGradient>
   </defs>
   <style>
   .sx-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
   .sx-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
   .sx-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-  .sx-in { animation: sx-in 0.9s cubic-bezier(.16,1,.3,1) both; }
-  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.4s cubic-bezier(.65,0,.35,1) .25s forwards; }
-  @keyframes sx-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .sx-in { animation: sx-in .95s cubic-bezier(.16,1,.3,1) both; }
+  .sx-d1 { animation-delay: .1s; } .sx-d2 { animation-delay: .22s; } .sx-d3 { animation-delay: .36s; }
+  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.6s cubic-bezier(.65,0,.35,1) .25s forwards; }
+  .sx-pulse { animation: sx-pulse 3.2s ease-in-out infinite; }
+  .sx-spin { transform-origin: center; animation: sx-spin 26s linear infinite; }
+  .sx-dash { stroke-dasharray: 5 6; animation: sx-dash 2.8s linear infinite; }
+  @keyframes sx-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @keyframes sx-draw { to { stroke-dashoffset: 0; } }
-  @media (prefers-reduced-motion: reduce) { .sx-in { animation: none; } .sx-draw { animation: none; stroke-dashoffset: 0; } }
+  @keyframes sx-pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes sx-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes sx-dash { to { stroke-dashoffset: -22; } }
+  @media (prefers-reduced-motion: reduce) {
+    .sx-in,.sx-draw,.sx-pulse,.sx-spin,.sx-dash { animation: none; stroke-dashoffset: 0; }
+  }
 </style>
-  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#h-bg)" stroke="#1E344A" stroke-width="1"/>
-  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#h-grid)"/>
-  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#h-glow)"/>
+  <rect x="4" y="4" width="1192" height="342" rx="22" fill="url(#bg-hero)" stroke="url(#bd-hero)" stroke-width="1.2"/>
+  <rect x="4" y="4" width="1192" height="342" rx="22" fill="url(#gr-hero)"/>
+  <rect x="4" y="4" width="1192" height="342" rx="22" fill="url(#gl-hero)"/>
+  <!-- Corner HUD brackets -->
+  <path d="M26 52 V26 H52 M1148 26 H1174 V52 M1174 298 V324 H1148 M52 324 H26 V298" fill="none" stroke="#39D9FF" stroke-opacity="0.45" stroke-width="1.4"/>
+  <!-- Top animated sheen line -->
+  <line x1="64" y1="4.5" x2="1136" y2="4.5" stroke="url(#sh-hero)" stroke-width="2"/>
 
-  <!-- Minimal geometric shield/node emblem on right -->
-  <g transform="translate(940, 62)" opacity="0.9">
-    <path d="M90 10 L166 40 V106 C166 156 130 186 90 202 C50 186 14 156 14 106 V40 Z" fill="#0D1522" fill-opacity="0.7" stroke="#39D9FF" stroke-width="1.4" stroke-opacity="0.65"/>
-    <path d="M90 30 L148 53 V104 C148 143 120 166 90 179 C60 166 32 143 32 104 V53 Z" fill="none" stroke="#14B8A6" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.7"/>
-    <circle cx="90" cy="100" r="22" fill="none" stroke="#39D9FF" stroke-width="1.4"/>
-    <circle cx="90" cy="100" r="5" fill="#39D9FF"/>
-    <line x1="90" y1="60" x2="90" y2="78" stroke="#14B8A6" stroke-width="1.2"/>
-    <line x1="90" y1="122" x2="90" y2="140" stroke="#14B8A6" stroke-width="1.2"/>
-    <line x1="50" y1="100" x2="68" y2="100" stroke="#14B8A6" stroke-width="1.2"/>
-    <line x1="112" y1="100" x2="130" y2="100" stroke="#14B8A6" stroke-width="1.2"/>
+  <!-- Right-side orbital AI-security emblem -->
+  <g transform="translate(965, 175)">
+    <circle r="132" fill="url(#h-orb)"/>
+    <circle r="118" fill="none" stroke="#2B5176" stroke-width="1" stroke-dasharray="3 6" class="sx-spin"/>
+    <circle r="92" fill="none" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
+    <circle r="66" fill="none" stroke="#39D9FF" stroke-opacity="0.55" stroke-width="1.2" class="sx-dash"/>
+    <!-- Hexagon shield -->
+    <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="#101D31" fill-opacity="0.88" stroke="#39D9FF" stroke-width="1.6"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="1"/>
+    <!-- Center core -->
+    <circle r="11" fill="#39D9FF" fill-opacity="0.18" stroke="#39D9FF" stroke-width="1.4" class="sx-pulse"/>
+    <circle r="4" fill="#EDF6FD"/>
+    <!-- Orbiting signal nodes -->
+    <circle cx="0" cy="-118" r="4.5" fill="#39D9FF" class="sx-pulse"/>
+    <circle cx="92" cy="0" r="4" fill="#14B8A6" class="sx-pulse"/>
+    <circle cx="-66" cy="0" r="3.5" fill="#EDF6FD" opacity="0.85"/>
+    <circle cx="65" cy="-65" r="3" fill="#39D9FF" opacity="0.8"/>
+    <circle cx="-65" cy="65" r="3" fill="#14B8A6" opacity="0.8"/>
+    <!-- Labels on emblem -->
+    <text class="sx-mono" x="0" y="-128" font-size="9" letter-spacing="2" text-anchor="middle" fill="#94ABC4">AI SEC</text>
+    <text class="sx-mono" x="0" y="138" font-size="9" letter-spacing="2" text-anchor="middle" fill="#94ABC4">APPSEC</text>
   </g>
 
+  <!-- Left editorial typography -->
   <g class="sx-in">
-    <rect x="64" y="54" width="236" height="28" rx="14" fill="#0D1522" stroke="#1E344A" stroke-width="1"/>
-    <circle cx="80" cy="68" r="3.5" fill="#14B8A6"/>
-    <text class="sx-mono" x="92" y="72" font-size="11" letter-spacing="2" fill="#39D9FF">SHADEX · PUNE, INDIA</text>
+    <rect x="64" y="46" width="276" height="28" rx="14" fill="#060A11" stroke="#2B5176" stroke-width="1"/>
+    <circle cx="81" cy="60" r="3.8" fill="#14B8A6" class="sx-pulse"/>
+    <text class="sx-mono" x="94" y="64" font-size="10.5" letter-spacing="2.2" fill="#39D9FF">SHADEX  ·  PUNE, INDIA</text>
 
-    <text class="sx-serif" x="64" y="148" font-size="60" fill="#E6F1FA" font-weight="400">Chetan Biranje</text>
-    <text class="sx-sans" x="64" y="190" font-size="22" fill="#39D9FF" font-weight="500">Cybersecurity &amp; AI Security Researcher</text>
-    <text class="sx-sans" x="64" y="226" font-size="16" fill="#8FA6BE">Web &amp; API Security · AppSec · DevSecOps · Reproducible Research</text>
-    <line x1="64" y1="252" x2="640" y2="252" stroke="url(#h-line)" stroke-width="1.5"/>
-    <text class="sx-mono" x="64" y="278" font-size="12" letter-spacing="1.2" fill="#5E7690">Accuracy over agreement  ·  Evidence over speculation  ·  Open-source tooling</text>
+    <text class="sx-serif" x="64" y="142" font-size="66" fill="url(#h-name)" font-weight="400">Chetan Biranje</text>
+    <text class="sx-sans" x="64" y="186" font-size="22" fill="#39D9FF" font-weight="500">Cybersecurity &amp; AI Security Researcher</text>
+    <text class="sx-sans" x="64" y="218" font-size="15.5" fill="#94ABC4">Designing open-source defenses, multilingual AI benchmarks, and reproducible security tests.</text>
+
+    <line class="sx-draw" x1="64" y1="244" x2="690" y2="244" stroke="url(#bd-hero)" stroke-width="1.4"/>
+
+    <!-- Micro status chips -->
+    <rect x="64" y="264" width="154" height="28" rx="8" fill="#060A11" stroke="#1B3149" stroke-width="1"/>
+    <text class="sx-mono" x="141" y="282" font-size="10.5" text-anchor="middle" fill="#EDF6FD">PYTHON  ·  C11</text>
+
+    <rect x="230" y="264" width="176" height="28" rx="8" fill="#060A11" stroke="#1B3149" stroke-width="1"/>
+    <text class="sx-mono" x="318" y="282" font-size="10.5" text-anchor="middle" fill="#14B8A6">ARCH LINUX LAB</text>
+
+    <rect x="418" y="264" width="218" height="28" rx="8" fill="#060A11" stroke="#14B8A6" stroke-opacity="0.6" stroke-width="1"/>
+    <circle cx="435" cy="278" r="3" fill="#14B8A6" class="sx-pulse"/>
+    <text class="sx-mono" x="533" y="282" font-size="10.5" text-anchor="middle" fill="#39D9FF">CI VERIFIED RESEARCH</text>
   </g>
 </svg>

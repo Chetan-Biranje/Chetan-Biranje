@@ -76,7 +76,15 @@
   <a href="https://medium.com/@chetanbiranje/jwt-security-common-mistakes-and-defensive-validation-d58a193a78d2"><img src="https://img.shields.io/badge/Read-JWT_Security-1E344A?style=for-the-badge&labelColor=070B12&logoColor=39D9FF&logo=medium" alt="JWT Security article"></a>
 </p>
 
-<img src="assets/shadex-editorial/title-05-activity.svg" width="100%" alt="05 Activity — Commits and repository snapshots.">
+<img src="assets/shadex-editorial/title-05-activity.svg" width="100%" alt="05 Activity — Live contributions and repository snapshots.">
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/output/github-contribution-grid-snake.svg">
+    <img alt="Animated GitHub contribution snake for Chetan Biranje" src="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <img width="48%" src="assets/demo-stats-local.svg" alt="GitHub statistics">
