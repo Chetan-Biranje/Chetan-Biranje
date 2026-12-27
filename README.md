@@ -86,13 +86,10 @@
   </picture>
 </p>
 
+<img src="assets/shadex-editorial/card-verified-metrics.svg" width="100%" alt="Verified live snapshot: 5 public repositories, 6 published Medium articles, 12/12 CI tests passing, daily contribution snake active.">
+
 <p align="center">
-  <img width="48%" src="assets/demo-stats-local.svg" alt="GitHub statistics">
-  <img width="48%" src="https://streak-stats.demolab.com?user=Chetan-Biranje&amp;background=070B12&amp;ring=39D9FF&amp;fire=14B8A6&amp;currStreakLabel=39D9FF&amp;sideLabels=8FA6BE&amp;dates=5E7690&amp;currStreakNum=E6F1FA&amp;sideNums=E6F1FA&amp;border=1E344A" alt="Contribution streak">
-</p>
-<p align="center">
-  <img width="48%" src="assets/demo-language-local.svg" alt="Repository language snapshot">
-  <img width="48%" src="assets/demo-activity-local.svg" alt="Contribution snapshot">
+  <img width="52%" src="https://streak-stats.demolab.com?user=Chetan-Biranje&amp;background=070B12&amp;ring=39D9FF&amp;fire=14B8A6&amp;currStreakLabel=39D9FF&amp;sideLabels=8FA6BE&amp;dates=5E7690&amp;currStreakNum=E6F1FA&amp;sideNums=E6F1FA&amp;border=1E344A" alt="Contribution streak">
 </p>
 
 <p align="center">

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" role="img" aria-label="Verified live snapshot: 5 public repositories, 6 published Medium articles, 12 of 12 CI API auth tests passing, daily contribution snake active.">
+  <defs>
+    <linearGradient id="bg-vm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09111D"/>
+      <stop offset="0.55" stop-color="#0C1524"/>
+      <stop offset="1" stop-color="#091522"/>
+    </linearGradient>
+    <linearGradient id="bd-vm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#2B5176"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="sh-vm" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#EDF6FD" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.42;1" dur="8s" begin="1s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .vm-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .vm-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .vm-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .vm-pulse { animation: vm-pulse 3s ease-in-out infinite; }
+    @keyframes vm-pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .vm-pulse { animation: none; } }
+  </style>
+  <rect x="36" y="8" width="1128" height="140" rx="18" fill="url(#bg-vm)" stroke="url(#bd-vm)" stroke-width="1.1"/>
+  <line x1="72" y1="8.5" x2="1128" y2="8.5" stroke="url(#sh-vm)" stroke-width="1.8"/>
+
+  <!-- Tile 1: Public Repos -->
+  <g transform="translate(72, 28)">
+    <rect width="248" height="100" rx="12" fill="#060A11" stroke="#1B3149"/>
+    <text class="vm-mono" x="20" y="28" font-size="10" letter-spacing="2" fill="#5B7490">PUBLIC REPOS</text>
+    <text class="vm-serif" x="20" y="72" font-size="40" fill="#EDF6FD">5</text>
+    <text class="vm-mono" x="20" y="90" font-size="9.5" fill="#39D9FF">VERIFIED · 2026-12-27</text>
+  </g>
+
+  <!-- Tile 2: Published Articles -->
+  <g transform="translate(342, 28)">
+    <rect width="248" height="100" rx="12" fill="#060A11" stroke="#1B3149"/>
+    <text class="vm-mono" x="20" y="28" font-size="10" letter-spacing="2" fill="#5B7490">MEDIUM ARTICLES</text>
+    <text class="vm-serif" x="20" y="72" font-size="40" fill="#EDF6FD">6</text>
+    <text class="vm-mono" x="20" y="90" font-size="9.5" fill="#14B8A6">DEC 2026 · PUBLIC</text>
+  </g>
+
+  <!-- Tile 3: CI Verified -->
+  <g transform="translate(612, 28)">
+    <rect width="248" height="100" rx="12" fill="#060A11" stroke="#14B8A6" stroke-opacity="0.6"/>
+    <text class="vm-mono" x="20" y="28" font-size="10" letter-spacing="2" fill="#14B8A6">CI REGRESSION</text>
+    <text class="vm-serif" x="20" y="72" font-size="40" fill="#39D9FF">12/12</text>
+    <text class="vm-mono" x="20" y="90" font-size="9.5" fill="#94ABC4">RUN #46970504429 PASS</text>
+  </g>
+
+  <!-- Tile 4: Snake Automation -->
+  <g transform="translate(882, 28)">
+    <rect width="246" height="100" rx="12" fill="#060A11" stroke="#1B3149"/>
+    <text class="vm-mono" x="20" y="28" font-size="10" letter-spacing="2" fill="#5B7490">CONTRIBUTION SNAKE</text>
+    <circle cx="26" cy="59" r="5" fill="#14B8A6" class="vm-pulse"/>
+    <text class="vm-serif" x="42" y="68" font-size="30" fill="#EDF6FD">Live</text>
+    <text class="vm-mono" x="20" y="90" font-size="9.5" fill="#14B8A6">DAILY WORKFLOW · ACTIVE</text>
+  </g>
+</svg>
