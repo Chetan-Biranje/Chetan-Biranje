@@ -1,24 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 192" width="1200" height="192" role="img" aria-label="ShadeGuard: Open-source defensive application security tooling by ShadeX for structured">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 212" width="1200" height="212" role="img" aria-label="ShadeGuard: Open-source defensive application security tooling by ShadeX">
+  <defs>
+    <linearGradient id="bg-p3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09111D"/>
+      <stop offset="0.55" stop-color="#0C1524"/>
+      <stop offset="1" stop-color="#091522"/>
+    </linearGradient>
+    <radialGradient id="gl-p3" cx="0.88" cy="0.48" r="0.48">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#14B8A6" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0C1524" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bd-p3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0.85"/>
+      <stop offset="0.35" stop-color="#2B5176"/>
+      <stop offset="1" stop-color="#1B3149"/>
+    </linearGradient>
+    <linearGradient id="sh-p3" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#39D9FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#EDF6FD" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.42;1" dur="8s" begin="1.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="gr-p3" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1B3149" stroke-width="0.45" stroke-opacity="0.35"/>
+    </pattern></defs>
   <style>
   .sx-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
   .sx-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
   .sx-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-  .sx-in { animation: sx-in 0.9s cubic-bezier(.16,1,.3,1) both; }
-  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.4s cubic-bezier(.65,0,.35,1) .25s forwards; }
-  @keyframes sx-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .sx-in { animation: sx-in .95s cubic-bezier(.16,1,.3,1) both; }
+  .sx-d1 { animation-delay: .1s; } .sx-d2 { animation-delay: .22s; } .sx-d3 { animation-delay: .36s; }
+  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.6s cubic-bezier(.65,0,.35,1) .25s forwards; }
+  .sx-pulse { animation: sx-pulse 3.2s ease-in-out infinite; }
+  .sx-spin { transform-origin: center; animation: sx-spin 26s linear infinite; }
+  .sx-dash { stroke-dasharray: 5 6; animation: sx-dash 2.8s linear infinite; }
+  @keyframes sx-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @keyframes sx-draw { to { stroke-dashoffset: 0; } }
-  @media (prefers-reduced-motion: reduce) { .sx-in { animation: none; } .sx-draw { animation: none; stroke-dashoffset: 0; } }
+  @keyframes sx-pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes sx-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes sx-dash { to { stroke-dashoffset: -22; } }
+  @media (prefers-reduced-motion: reduce) {
+    .sx-in,.sx-draw,.sx-pulse,.sx-spin,.sx-dash { animation: none; stroke-dashoffset: 0; }
+  }
 </style>
-  <rect x="36" y="8" width="1128" height="174" rx="16" fill="#0D1522" stroke="#1E344A" stroke-width="1"/>
-  <rect x="36" y="8" width="4" height="174" rx="2" fill="#39D9FF"/>
-  <g class="sx-in">
-    <text class="sx-mono" x="72" y="42" font-size="11" letter-spacing="2.2" fill="#39D9FF">PROJECT 03  ·  DEFENSIVE APPSEC</text>
-    <rect x="964" y="24" width="166" height="24" rx="12" fill="#070B12" stroke="#39D9FF" stroke-opacity="0.55" stroke-width="1"/>
-    <text class="sx-mono" x="1047" y="40" font-size="10.5" letter-spacing="1.2" text-anchor="middle" fill="#39D9FF">PUBLIC REPO</text>
+  <rect x="36" y="8" width="1128" height="196" rx="18" fill="url(#bg-p3)" stroke="url(#bd-p3)" stroke-width="1.1"/>
+  <rect x="36" y="8" width="1128" height="196" rx="18" fill="url(#gl-p3)"/>
+  <line x1="72" y1="8.5" x2="1128" y2="8.5" stroke="url(#sh-p3)" stroke-width="1.8"/>
 
-    <text class="sx-serif" x="72" y="82" font-size="30" fill="#E6F1FA" font-weight="400">ShadeGuard</text>
-    <text class="sx-sans" x="72" y="112" font-size="14.5" fill="#8FA6BE">Open-source defensive application security tooling by ShadeX for structured</text>
-    <text class="sx-sans" x="72" y="133" font-size="14.5" fill="#8FA6BE">AppSec workflows, security review automation, and reproducible checks.</text>
-    <rect x="72" y="136" width="74" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="109.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">Python</text><rect x="156" y="136" width="74" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="193.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">AppSec</text><rect x="240" y="136" width="98" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="289.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">DevSecOps</text><rect x="348" y="136" width="106" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="401.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">Automation</text>
+  <g class="sx-in">
+    <text class="sx-mono" x="72" y="44" font-size="11" letter-spacing="2.4" fill="#39D9FF">03  ·  DEFENSIVE APPLICATION SECURITY</text>
+    <text class="sx-serif" x="72" y="88" font-size="36" fill="#EDF6FD">ShadeGuard</text>
+    <text class="sx-sans" x="72" y="120" font-size="14.5" fill="#94ABC4">Open-source defensive AppSec tooling by ShadeX for structured code review,</text>
+    <text class="sx-sans" x="72" y="140" font-size="14.5" fill="#94ABC4">security automation, and reproducible defensive checks.</text>
+    <g transform="translate(72, 160)">
+      <rect width="74" height="26" rx="13" fill="#060A11" stroke="#2B5176"/><text class="sx-mono" x="37" y="17" font-size="10.5" text-anchor="middle" fill="#39D9FF">Python</text>
+      <rect x="84" width="82" height="26" rx="13" fill="#060A11" stroke="#1B3149"/><text class="sx-mono" x="125" y="17" font-size="10.5" text-anchor="middle" fill="#94ABC4">AppSec</text>
+      <rect x="176" width="102" height="26" rx="13" fill="#060A11" stroke="#1B3149"/><text class="sx-mono" x="227" y="17" font-size="10.5" text-anchor="middle" fill="#94ABC4">DevSecOps</text>
+    </g>
+  </g>
+
+  <g transform="translate(780, 34)">
+    <rect x="0" y="0" width="348" height="144" rx="14" fill="#060A11" stroke="#1B3149" stroke-width="1"/>
+    <text class="sx-mono" x="16" y="24" font-size="9.5" letter-spacing="1.8" fill="#5B7490">DEFENSIVE WORKFLOW</text>
+    <g transform="translate(18, 44)">
+      <rect width="70" height="44" rx="8" fill="#101D31" stroke="#2B5176"/>
+      <text class="sx-mono" x="35" y="26" font-size="9.5" text-anchor="middle" fill="#EDF6FD">CODE</text>
+      <line x1="70" y1="22" x2="82" y2="22" stroke="#39D9FF" stroke-width="1.3"/>
+      <rect x="82" width="70" height="44" rx="8" fill="#0C1524" stroke="#39D9FF"/>
+      <text class="sx-mono" x="117" y="26" font-size="9.5" text-anchor="middle" fill="#39D9FF">AUDIT</text>
+      <line x1="152" y1="22" x2="164" y2="22" stroke="#39D9FF" stroke-width="1.3"/>
+      <rect x="164" width="70" height="44" rx="8" fill="#101D31" stroke="#14B8A6"/>
+      <text class="sx-mono" x="199" y="26" font-size="9.5" text-anchor="middle" fill="#14B8A6">RULES</text>
+      <line x1="234" y1="22" x2="246" y2="22" stroke="#14B8A6" stroke-width="1.3"/>
+      <rect x="246" width="66" height="44" rx="8" fill="#0C1524" stroke="#14B8A6" stroke-width="1.4"/>
+      <text class="sx-mono" x="279" y="26" font-size="9.5" text-anchor="middle" fill="#EDF6FD">CHECK</text>
+    </g>
+    <text class="sx-mono" x="18" y="122" font-size="9.5" fill="#94ABC4">github.com/Chetan-Biranje/ShadeGuard</text>
   </g>
 </svg>

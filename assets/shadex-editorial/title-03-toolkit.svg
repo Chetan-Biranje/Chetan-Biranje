@@ -1,30 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-label="03 TOOLKIT: The stack I verify with.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" role="img" aria-label="03 TOOLKIT: The stack I verify with.">
   <defs>
     <linearGradient id="tl-03" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="1164" y2="0">
       <stop offset="0" stop-color="#39D9FF"/>
-      <stop offset="0.45" stop-color="#14B8A6"/>
-      <stop offset="1" stop-color="#1E344A" stop-opacity="0"/>
+      <stop offset="0.38" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#1B3149" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ts-03" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="0" y2="0">
       <stop offset="0" stop-color="#39D9FF"/>
-      <stop offset="0.5" stop-color="#E6F1FA"/>
+      <stop offset="0.5" stop-color="#EDF6FD"/>
       <stop offset="1" stop-color="#14B8A6"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.45;1" dur="7s" begin="1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.42;1" dur="7s" begin="1s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
   <style>
   .sx-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
   .sx-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
   .sx-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-  .sx-in { animation: sx-in 0.9s cubic-bezier(.16,1,.3,1) both; }
-  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.4s cubic-bezier(.65,0,.35,1) .25s forwards; }
-  @keyframes sx-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .sx-in { animation: sx-in .95s cubic-bezier(.16,1,.3,1) both; }
+  .sx-d1 { animation-delay: .1s; } .sx-d2 { animation-delay: .22s; } .sx-d3 { animation-delay: .36s; }
+  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.6s cubic-bezier(.65,0,.35,1) .25s forwards; }
+  .sx-pulse { animation: sx-pulse 3.2s ease-in-out infinite; }
+  .sx-spin { transform-origin: center; animation: sx-spin 26s linear infinite; }
+  .sx-dash { stroke-dasharray: 5 6; animation: sx-dash 2.8s linear infinite; }
+  @keyframes sx-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @keyframes sx-draw { to { stroke-dashoffset: 0; } }
-  @media (prefers-reduced-motion: reduce) { .sx-in { animation: none; } .sx-draw { animation: none; stroke-dashoffset: 0; } }
+  @keyframes sx-pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes sx-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes sx-dash { to { stroke-dashoffset: -22; } }
+  @media (prefers-reduced-motion: reduce) {
+    .sx-in,.sx-draw,.sx-pulse,.sx-spin,.sx-dash { animation: none; stroke-dashoffset: 0; }
+  }
 </style>
   <g class="sx-in">
-    <text class="sx-mono" x="36" y="34" font-size="12" letter-spacing="3" fill="#14B8A6"><tspan fill="#39D9FF" font-weight="600">03</tspan>   TOOLKIT</text>
-    <text class="sx-serif" x="36" y="76" font-size="34" fill="url(#ts-03)" font-weight="400">The stack I verify with.</text>
+    <circle cx="42" cy="30" r="3" fill="#39D9FF" class="sx-pulse"/>
+    <text class="sx-mono" x="56" y="34" font-size="11.5" letter-spacing="3" fill="#14B8A6"><tspan fill="#39D9FF" font-weight="600">03</tspan>   TOOLKIT</text>
+    <text class="sx-serif" x="36" y="78" font-size="36" fill="url(#ts-03)" font-weight="400">The stack I verify with.</text>
   </g>
-  <line class="sx-draw" x1="36" y1="96" x2="1164" y2="96" stroke="url(#tl-03)" stroke-width="1.5"/>
+  <line class="sx-draw" x1="36" y1="98" x2="1164" y2="98" stroke="url(#tl-03)" stroke-width="1.5"/>
+  <circle cx="36" cy="98" r="2.5" fill="#39D9FF"/>
 </svg>

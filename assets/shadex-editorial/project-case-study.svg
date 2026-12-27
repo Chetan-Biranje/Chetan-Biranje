@@ -1,24 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 192" width="1200" height="192" role="img" aria-label="Multi-Tenant API Authorization: Tests 12 role × action combinations across two fictional organizations in SQLite.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 242" width="1200" height="242" role="img" aria-label="Verified Case Study: Multi-Tenant API Authorization with 12 role and action tests, CI run 46970504429">
+  <defs>
+    <linearGradient id="bg-cs" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09111D"/>
+      <stop offset="0.55" stop-color="#0C1524"/>
+      <stop offset="1" stop-color="#091522"/>
+    </linearGradient>
+    <radialGradient id="gl-cs" cx="0.88" cy="0.48" r="0.48">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#39D9FF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0C1524" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bd-cs" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.85"/>
+      <stop offset="0.35" stop-color="#2B5176"/>
+      <stop offset="1" stop-color="#1B3149"/>
+    </linearGradient>
+    <linearGradient id="sh-cs" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#EDF6FD" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#39D9FF" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.42;1" dur="8s" begin="1.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="gr-cs" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1B3149" stroke-width="0.45" stroke-opacity="0.35"/>
+    </pattern></defs>
   <style>
   .sx-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
   .sx-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
   .sx-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-  .sx-in { animation: sx-in 0.9s cubic-bezier(.16,1,.3,1) both; }
-  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.4s cubic-bezier(.65,0,.35,1) .25s forwards; }
-  @keyframes sx-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .sx-in { animation: sx-in .95s cubic-bezier(.16,1,.3,1) both; }
+  .sx-d1 { animation-delay: .1s; } .sx-d2 { animation-delay: .22s; } .sx-d3 { animation-delay: .36s; }
+  .sx-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: sx-draw 1.6s cubic-bezier(.65,0,.35,1) .25s forwards; }
+  .sx-pulse { animation: sx-pulse 3.2s ease-in-out infinite; }
+  .sx-spin { transform-origin: center; animation: sx-spin 26s linear infinite; }
+  .sx-dash { stroke-dasharray: 5 6; animation: sx-dash 2.8s linear infinite; }
+  @keyframes sx-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @keyframes sx-draw { to { stroke-dashoffset: 0; } }
-  @media (prefers-reduced-motion: reduce) { .sx-in { animation: none; } .sx-draw { animation: none; stroke-dashoffset: 0; } }
+  @keyframes sx-pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes sx-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes sx-dash { to { stroke-dashoffset: -22; } }
+  @media (prefers-reduced-motion: reduce) {
+    .sx-in,.sx-draw,.sx-pulse,.sx-spin,.sx-dash { animation: none; stroke-dashoffset: 0; }
+  }
 </style>
-  <rect x="36" y="8" width="1128" height="174" rx="16" fill="#0D1522" stroke="#1E344A" stroke-width="1"/>
-  <rect x="36" y="8" width="4" height="174" rx="2" fill="#14B8A6"/>
-  <g class="sx-in">
-    <text class="sx-mono" x="72" y="42" font-size="11" letter-spacing="2.2" fill="#14B8A6">CASE STUDY  ·  VERIFIED CI REGRESSION SUITE</text>
-    <rect x="964" y="24" width="166" height="24" rx="12" fill="#070B12" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1"/>
-    <text class="sx-mono" x="1047" y="40" font-size="10.5" letter-spacing="1.2" text-anchor="middle" fill="#14B8A6">CI VERIFIED</text>
+  <rect x="36" y="8" width="1128" height="226" rx="18" fill="url(#bg-cs)" stroke="url(#bd-cs)" stroke-width="1.1"/>
+  <rect x="36" y="8" width="1128" height="226" rx="18" fill="url(#gl-cs)"/>
+  <line x1="72" y1="8.5" x2="1128" y2="8.5" stroke="url(#sh-cs)" stroke-width="1.8"/>
 
-    <text class="sx-serif" x="72" y="82" font-size="30" fill="#E6F1FA" font-weight="400">Multi-Tenant API Authorization</text>
-    <text class="sx-sans" x="72" y="112" font-size="14.5" fill="#8FA6BE">Tests 12 role × action combinations across two fictional organizations in SQLite.</text>
-    <text class="sx-sans" x="72" y="133" font-size="14.5" fill="#8FA6BE">Verification rule: every denied write must leave stored name and archive state unchanged.</text>
-    <rect x="72" y="136" width="74" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="109.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">Python</text><rect x="156" y="136" width="74" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="193.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">SQLite</text><rect x="240" y="136" width="138" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="309.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">GitHub Actions</text><rect x="388" y="136" width="154" height="26" rx="13" fill="#070B12" stroke="#1E344A" stroke-width="1"/><text class="sx-mono" x="465.0" y="153" font-size="11" text-anchor="middle" fill="#8FA6BE">Run #46970504429</text>
+  <g class="sx-in">
+    <text class="sx-mono" x="72" y="44" font-size="11" letter-spacing="2.4" fill="#14B8A6">04  ·  CI-VERIFIED CASE STUDY</text>
+    <text class="sx-serif" x="72" y="88" font-size="33" fill="#EDF6FD">Multi-Tenant API Authorization</text>
+    <text class="sx-sans" x="72" y="120" font-size="14.5" fill="#94ABC4">Tests 12 role × action combinations across two fictional orgs in SQLite.</text>
+    <text class="sx-sans" x="72" y="142" font-size="14.5" fill="#94ABC4">Rule: every denied write must leave stored name &amp; archive state unchanged.</text>
+    <g transform="translate(72, 168)">
+      <rect width="196" height="28" rx="14" fill="#14B8A6" fill-opacity="0.16" stroke="#14B8A6" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3.5" fill="#14B8A6" class="sx-pulse"/>
+      <text class="sx-mono" x="104" y="18" font-size="10.5" text-anchor="middle" fill="#14B8A6">CI PASS · #46970504429</text>
+      <rect x="208" width="136" height="28" rx="14" fill="#060A11" stroke="#2B5176"/>
+      <text class="sx-mono" x="276" y="18" font-size="10.5" text-anchor="middle" fill="#39D9FF">12/12 TESTS</text>
+    </g>
+  </g>
+
+  <g transform="translate(780, 28)">
+    <rect x="0" y="0" width="348" height="186" rx="14" fill="#060A11" stroke="#2B5176" stroke-width="1"/>
+    <text class="sx-mono" x="16" y="24" font-size="9.5" letter-spacing="1.6" fill="#39D9FF">PERMISSION MATRIX (VERIFIED)</text>
+    <text class="sx-mono" x="144" y="47" font-size="9" text-anchor="middle" fill="#5B7490">READ</text>
+    <text class="sx-mono" x="218" y="47" font-size="9" text-anchor="middle" fill="#5B7490">RENAME</text>
+    <text class="sx-mono" x="292" y="47" font-size="9" text-anchor="middle" fill="#5B7490">ARCHIVE</text>
+    <text class="sx-mono" x="16" y="71" font-size="10" fill="#94ABC4">Viewer</text><rect x="112" y="58" width="64" height="19" rx="5" fill="#14B8A6" fill-opacity="0.2" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="0.9"/><text class="sx-mono" x="144" y="71" font-size="9.5" text-anchor="middle" fill="#14B8A6">ALLOW</text><rect x="186" y="58" width="64" height="19" rx="5" fill="#09111D" stroke="#1B3149" stroke-width="0.9"/><text class="sx-mono" x="218" y="71" font-size="9.5" text-anchor="middle" fill="#5B7490">DENY</text><rect x="260" y="58" width="64" height="19" rx="5" fill="#09111D" stroke="#1B3149" stroke-width="0.9"/><text class="sx-mono" x="292" y="71" font-size="9.5" text-anchor="middle" fill="#5B7490">DENY</text><text class="sx-mono" x="16" y="97" font-size="10" fill="#94ABC4">Editor</text><rect x="112" y="84" width="64" height="19" rx="5" fill="#14B8A6" fill-opacity="0.2" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="0.9"/><text class="sx-mono" x="144" y="97" font-size="9.5" text-anchor="middle" fill="#14B8A6">ALLOW</text><rect x="186" y="84" width="64" height="19" rx="5" fill="#14B8A6" fill-opacity="0.2" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="0.9"/><text class="sx-mono" x="218" y="97" font-size="9.5" text-anchor="middle" fill="#14B8A6">ALLOW</text><rect x="260" y="84" width="64" height="19" rx="5" fill="#09111D" stroke="#1B3149" stroke-width="0.9"/><text class="sx-mono" x="292" y="97" font-size="9.5" text-anchor="middle" fill="#5B7490">DENY</text><text class="sx-mono" x="16" y="123" font-size="10" fill="#94ABC4">Admin</text><rect x="112" y="110" width="64" height="19" rx="5" fill="#14B8A6" fill-opacity="0.2" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="0.9"/><text class="sx-mono" x="144" y="123" font-size="9.5" text-anchor="middle" fill="#14B8A6">ALLOW</text><rect x="186" y="110" width="64" height="19" rx="5" fill="#14B8A6" fill-opacity="0.2" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="0.9"/><text class="sx-mono" x="218" y="123" font-size="9.5" text-anchor="middle" fill="#14B8A6">ALLOW</text><rect x="260" y="110" width="64" height="19" rx="5" fill="#14B8A6" fill-opacity="0.2" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="0.9"/><text class="sx-mono" x="292" y="123" font-size="9.5" text-anchor="middle" fill="#14B8A6">ALLOW</text><text class="sx-mono" x="16" y="149" font-size="10" fill="#94ABC4">Outside</text><rect x="112" y="136" width="64" height="19" rx="5" fill="#09111D" stroke="#1B3149" stroke-width="0.9"/><text class="sx-mono" x="144" y="149" font-size="9.5" text-anchor="middle" fill="#5B7490">DENY</text><rect x="186" y="136" width="64" height="19" rx="5" fill="#09111D" stroke="#1B3149" stroke-width="0.9"/><text class="sx-mono" x="218" y="149" font-size="9.5" text-anchor="middle" fill="#5B7490">DENY</text><rect x="260" y="136" width="64" height="19" rx="5" fill="#09111D" stroke="#1B3149" stroke-width="0.9"/><text class="sx-mono" x="292" y="149" font-size="9.5" text-anchor="middle" fill="#5B7490">DENY</text>
+    <text class="sx-mono" x="16" y="174" font-size="9" fill="#5B7490">Python · SQLite · GitHub Actions</text>
   </g>
 </svg>
