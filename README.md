@@ -86,22 +86,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <img width="48%" src="assets/demo-stats-local.svg" alt="GitHub statistics">
-  <img width="48%" src="https://streak-stats.demolab.com?user=Chetan-Biranje&amp;background=070B12&amp;ring=39D9FF&amp;fire=14B8A6&amp;currStreakLabel=39D9FF&amp;sideLabels=8FA6BE&amp;dates=5E7690&amp;currStreakNum=E6F1FA&amp;sideNums=E6F1FA&amp;border=1E344A" alt="Contribution streak">
-</p>
-<p align="center">
-  <img width="48%" src="assets/demo-language-local.svg" alt="Repository language snapshot">
-  <img width="48%" src="assets/demo-activity-local.svg" alt="Contribution snapshot">
-</p>
-
-<p align="center">
-  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="52" height="52" alt="Pull Shark ×2"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="52" height="52" alt="Pair Extraordinaire"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="52" height="52" alt="YOLO"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="52" height="52" alt="Quickdraw"></a>
-</p>
-
 <img src="assets/shadex-editorial/title-06-connect.svg" width="100%" alt="06 Connect — Let's build verifiable security.">
 
 <p align="center">
